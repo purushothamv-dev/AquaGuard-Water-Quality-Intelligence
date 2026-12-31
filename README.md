@@ -1,4 +1,4 @@
-# Project 016 — AquaGuard: Water Quality Intelligence
+#  AquaGuard: Water Quality Intelligence
 
 A data-science application for exploring water-quality measurements, identifying unusual readings, and estimating whether a sample meets the demo project's safe/unsafe classification criteria.
 
@@ -16,7 +16,7 @@ A data-science application for exploring water-quality measurements, identifying
 
 ## Project structure
 ```text
-Project_016_AquaGuard_Water_Quality_Intelligence/
+AquaGuard_Water_Quality_Intelligence/
 ├── data/sample_water_quality.csv
 ├── models/                         # created after training
 ├── reports/                        # created after training
