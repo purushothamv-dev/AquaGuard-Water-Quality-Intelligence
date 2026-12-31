@@ -4,7 +4,7 @@ from pathlib import Path
 import joblib
 import pandas as pd
 from src.pipeline import FEATURES
-
+            
 def predict(record, model_path="models/aquaguard_classifier.joblib"):
     model = joblib.load(model_path)
     frame = pd.DataFrame([{key: record[key] for key in FEATURES}])
