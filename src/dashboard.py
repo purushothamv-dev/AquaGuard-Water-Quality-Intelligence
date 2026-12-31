@@ -4,7 +4,7 @@ import pandas as pd
 import streamlit as st
 import joblib
 from src.pipeline import FEATURES
-
+             
 st.set_page_config(page_title="AquaGuard | Water Quality Intelligence", page_icon="💧", layout="wide")
 st.title("💧 AquaGuard — Water Quality Intelligence")
 st.caption("Synthetic-data demonstration only. Not a certified water-testing tool.")
