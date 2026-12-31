@@ -1,7 +1,7 @@
 #  AquaGuard: Water Quality Intelligence
 
 A data-science application for exploring water-quality measurements, identifying unusual readings, and estimating whether a sample meets the demo project's safe/unsafe classification criteria.
-
+            
 ## What it includes
 - Reproducible synthetic water-quality dataset generator
 - Input validation and preprocessing pipeline
