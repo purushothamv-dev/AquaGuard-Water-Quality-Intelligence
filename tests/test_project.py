@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-
+                        
 from src.generate_data import make_dataset
 from src.pipeline import load_dataset
 from src.train import train
